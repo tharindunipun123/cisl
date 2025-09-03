@@ -50,7 +50,7 @@ const Header = () => {
 
             {/* Desktop Navigation */}
             <nav className="hidden lg:flex">
-              <div className="bg-gradient-to-r from-red-600 to-red-700 px-8 py-4 rounded-l-full">
+              <div className="bg-gradient-to-r from-red-600 to-red-700 px-8 py-4 rounded-full">
                 <ul className="flex items-center space-x-8 text-white font-medium">
                   {mockData.navigation.map((item) => (
                     <li key={item.name}>
