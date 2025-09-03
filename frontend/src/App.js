@@ -10,6 +10,14 @@ import EventsSection from "./components/EventsSection";
 import BlogSection from "./components/BlogSection";
 import Footer from "./components/Footer";
 
+// Import page components
+import AboutPage from "./pages/AboutPage";
+import CoursesPage from "./pages/CoursesPage";
+import EventsPage from "./pages/EventsPage";
+import BlogPage from "./pages/BlogPage";
+import ReviewsPage from "./pages/ReviewsPage";
+import ContactPage from "./pages/ContactPage";
+
 const Home = () => {
   return (
     <div className="min-h-screen">
@@ -31,6 +39,12 @@ function App() {
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/courses" element={<CoursesPage />} />
+          <Route path="/events" element={<EventsPage />} />
+          <Route path="/blog" element={<BlogPage />} />
+          <Route path="/reviews" element={<ReviewsPage />} />
+          <Route path="/contact" element={<ContactPage />} />
         </Routes>
       </BrowserRouter>
     </div>
